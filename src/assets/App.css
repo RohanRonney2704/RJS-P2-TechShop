@@ -1,0 +1,8 @@
+.app {
+  min-height: 500px;
+  background-color: black;
+  color: whitesmoke;
+  display: contents;
+  justify-content: center;
+  align-content: center;
+}

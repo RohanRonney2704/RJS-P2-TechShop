@@ -1,0 +1,224 @@
+.All {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.Hero {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 10px;
+    padding: 50px;
+}
+
+.Hero-Info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.Main-Line {
+    background-color: black;
+    color: whitesmoke;
+    padding: 5px;
+    column-gap: 15px;
+}
+
+.Hero-Img {
+    width: 300px;
+    height: 300px;
+    display: flex;
+    padding: 25px;
+    border: 1px solid whitesmoke;
+    border-radius: 10px;
+}
+
+.Hero h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.HeroPrice-Tag {
+    font-size: 20px;
+    margin: 0;
+}
+
+.HeroPrice-Tag s {
+    color: grey;
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+.CB {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    height: fit-content;
+    width: fit-content;
+}
+
+.CB:hover {
+    background-color: darkred;
+}
+
+.Top-Products {
+    padding: 40px;
+}
+
+.TP-TitleCard {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.Category-Tabs {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.Category-Tabs button {
+    background: none;
+    border: none;
+    color: gray;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.Category-Tabs button.active {
+    background-color: red;
+    color: whitesmoke;
+}
+
+.Product-Grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+@media (max-width: 1024px) {
+    .Product-Grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .Product-Grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ProductCard {
+    background-color: black;
+    border-radius: 5px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ProductCard-Img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin: 15px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.ProductCard h3 {
+    font-size: 15px;
+    margin: 5px;
+}
+
+.ProductCard-Info {
+    font-size: 15px;
+    color: gray;
+    margin: 15px;
+}
+
+.ProductCard p {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 15px;
+}
+
+.ProductCard p s {
+    color: gray;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.ProductCard button {
+    background-color: red;
+    color: whitesmoke;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+}
+
+.ProductCard button:hover {
+    background-color: darkred;
+}
+
+.Featured-Products {
+    display: flex;
+    padding: 45px;
+    border: 1px solid whitesmoke;
+    border-radius: 10px;
+    color: wheat;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.Featured-Row {
+    display: flex;
+    gap: 20px;
+    overflow-x: visible;
+    padding: 5px;
+}
+
+.FeaturedCard {
+    flex: 0 0 180px;
+    text-align: center;
+    transform: scaleZ(3);
+}
+
+.FeaturedCard-Img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    border: 1px solid whitesmoke;
+    border-radius: 10px;
+}
+
+.FeaturedCard :hover {
+    transition: 0.5s;
+}
+
+.FeaturedCard p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.FeaturedCard p s {
+    color: gray;
+    margin-left: 5px;
+}

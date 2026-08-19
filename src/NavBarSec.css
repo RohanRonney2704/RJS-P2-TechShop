@@ -1,0 +1,48 @@
+.NavBar {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.NavBar-gross {
+    display: flex;
+    color: whitesmoke;
+    border: none;
+    height: 30px;
+    border-radius: 5px;
+    padding: 40px;
+}
+
+.NavBar-logo {
+    text-align: left;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: whitesmoke;
+}
+
+.NavBar-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 1s;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.NavBar-actions :hover {
+    color: whitesmoke;
+    transform: scale(1.5);
+}
+
+.NavBar-mobile-menu {
+    display: flex;
+    justify-content: space-between;
+    align-content: space-between;
+    font-size: x-large;
+    color: whitesmoke;
+    text-shadow: 5px;
+    text-decoration: none;
+    font-weight: 400;
+    padding: 40px;
+}

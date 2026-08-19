@@ -1,0 +1,121 @@
+.Cart {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    color: whitesmoke;
+}
+
+.Cart-Items {
+    flex: none;
+}
+
+.Cart-Item {
+    display: contents;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid black;
+}
+
+.Cart-Item-Img {
+    width: fit-content;
+    height: fit-content;
+    border: 1px none;
+    border-radius: 10px;
+}
+
+.Cart-Item-Details {
+    flex: 1;
+}
+
+.Cart-Item-Top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.Cart-Remove {
+    background: none;
+    border: none;
+    color: whitesmoke;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.Cart-Item-Details p {
+    margin: 10px;
+    font-size: 20px;
+}
+
+.Cart-Item-Details p s {
+    color: gray;
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+.Cart-Qty {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.Cart-Qty button {
+    background: black;
+    border: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Cart-Qty span {
+    color: red;
+    font-weight: bold;
+}
+
+.Cart-Summary {
+    flex: 1;
+    padding: 25px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.Summary-Row {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.Discount {
+    color: limegreen;
+}
+
+.Free {
+    color: limegreen;
+}
+
+.Summary-Total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.Checkout-Btn {
+    width: 100%;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.Checkout-Btn:hover {
+    background-color: darkred;
+}

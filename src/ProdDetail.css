@@ -1,0 +1,182 @@
+.ProductDetail {
+    background-color: black;
+    color: whitesmoke;
+    padding: 40px;
+}
+
+.PD-Top {
+    display: flex;
+    gap: 50px;
+}
+
+.PD-Gallery {
+    display: flex;
+    gap: 15px;
+}
+
+.PD-Thumbs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.PD-Thumb {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    border: 1px solid gray;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.PD-Thumb.active {
+    border-color: red;
+}
+
+.PD-MainImage {
+    width: fit-content;
+    height: fit-content;
+    object-fit: contain;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.PD-Info {
+    flex: 1;
+}
+
+.PD-Subtitle {
+    color: gray;
+    margin: 5px;
+    padding: 5px;
+}
+
+.PD-Rating {
+    color: gold;
+    margin: 15px;
+}
+
+.PD-PriceBlock {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.PD-OldPrice {
+    color: gray;
+    font-size: 15px;
+    text-decoration: line-through;
+    font-weight: normal;
+}
+
+.PD-InStock {
+    background-color: lime;
+    color: whitesmoke;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.PD-Savings {
+    color: lime;
+    margin: 20px;
+}
+
+.PD-Offers {
+    margin: 20px;
+}
+
+.PD-OfferRow {
+    display: flex;
+    gap: 15px;
+    margin: 10px;
+}
+
+.PD-OfferRow span {
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 5px;
+    flex: 1;
+}
+
+.PD-AddToCart {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.PD-AddToCart:hover {
+    background-color: darkred;
+}
+
+.PD-Tabs {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+
+.PD-Tab {
+    background: none;
+    border: none;
+    color: gray;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.PD-Tab.active {
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
+
+.PD-Specs div {
+    display: flex;
+    justify-content: space-between;
+    max-width: 400px;
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+
+.PD-Related {
+    margin-top: 60px;
+}
+
+.PD-RelatedGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.PD-RelatedCard {
+    background-color: black;
+    border-radius: 5px;
+    padding: 15px;
+    text-decoration: none;
+    color: whitesmoke;
+    display: block;
+}
+
+.PD-RelatedCard img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.PD-RelatedCard p s {
+    color: gray;
+    margin-left: 5px;
+}
+
+.NotFound {
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
